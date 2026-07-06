@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+</head>
+<body>
+  <h1>JSH Travels</h1>
+  <a href="index.html">Home</a> |
+  <a href="destinations.html">Destinations</a> |
+  <a href="details.html">Packages</a> |
+  <h2>Book Your Trip</h2>
+  <form>
+    <label> Name</label><br>
+    <input type="text" id="name" name="name" placeholder=" Full name" required><br><br>
+
+    <label for="email">Email Address</label><br>
+    <input type="email" id="email" name="email" placeholder=" Email id" required ><br><br>
+
+    <label for="travelers">Number of Travelers</label><br>
+    <input type="number" id="travelers" name="travelers" min="1" max="15" ><br><br>
+
+    <label for="date">Travel Date</label><br>
+    <input type="date" id="date" name="date"><br><br>
+
+    <label for="destination">Choose Destination</label><br>
+    <select id="destination" name="destination">
+      <option value="Goa">Goa,India</option>
+      <option value="paris">Paris,France</option>
+      <option value="The Grand Palace">The Grand Palace,Bangkok</option>
+
+    </select><br><br>
+
+    <label>Trip Type</label><br>
+    <input type="radio" id="solo" name="triptype" value="solo">
+    <label for="solo">Solo</label>
+    <input type="radio" id="couple" name="triptype" value="couple">
+    <label for="couple">Couple</label>
+    <input type="radio" id="family" name="triptype" value="family">
+    <label for="family">Family</label>
+    <input type="radio" id="group" name="triptype" value="group">
+    <label for="group">Group</label><br><br>
+
+    <label>Add-ons</label><br>
+    <input type="checkbox" id="hotel" name="addons" value="hotel">
+    <label for="hotel">Hotel</label>
+    <input type="checkbox" id="flight" name="addons" value="flight">
+    <label for="flight">Flight</label>
+    <input type="checkbox" id="guide" name="addons" value="guide">
+    <label for="guide">Local Guide</label><br><br>
+
+    <button type="submit">Confirm Booking</button>
+    </form>
+    <p><a href="destinations.html">Go To Destinations</a></p>
+
+</body>
+</html>
